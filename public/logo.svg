@@ -1,0 +1,35 @@
+<svg width="240" height="240" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer compass star -->
+  <g transform="translate(120, 120)">
+    <!-- Background circle -->
+    <circle cx="0" cy="0" r="110" fill="#E8EEF7" stroke="#2B5EA6" stroke-width="3"/>
+    
+    <!-- Compass points (simplified) -->
+    <polygon points="0,-100 10,-30 0,-20 -10,-30" fill="#C5D3E8" opacity="0.5"/>
+    <polygon points="100,0 30,10 20,0 30,-10" fill="#C5D3E8" opacity="0.5"/>
+    <polygon points="0,100 10,30 0,20 -10,30" fill="#C5D3E8" opacity="0.5"/>
+    <polygon points="-100,0 -30,10 -20,0 -30,-10" fill="#C5D3E8" opacity="0.5"/>
+    
+    <!-- Main blue circle -->
+    <circle cx="0" cy="0" r="85" fill="#2B5EA6" stroke="#1a3d6b" stroke-width="4"/>
+    
+    <!-- Inner lighter circle -->
+    <circle cx="0" cy="0" r="75" fill="#4A7BC8" stroke="white" stroke-width="2"/>
+    
+    <!-- Compass tool / Laboramus symbol -->
+    <g transform="rotate(-45)">
+      <line x1="-15" y1="-25" x2="-15" y2="25" stroke="white" stroke-width="3" stroke-linecap="round"/>
+      <line x1="15" y1="-25" x2="15" y2="25" stroke="white" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="-15" cy="-25" r="4" fill="white"/>
+      <circle cx="15" cy="-25" r="4" fill="white"/>
+    </g>
+    
+    <!-- Text -->
+    <text x="0" y="-45" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white" text-anchor="middle">INSTITUTI</text>
+    <text x="0" y="50" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="white" text-anchor="middle">HARRY FULTZ</text>
+    <text x="0" y="70" font-family="Arial, sans-serif" font-size="14" fill="white" text-anchor="middle" opacity="0.9">1921</text>
+    
+    <!-- Laboramus text on arc (simplified) -->
+    <text x="0" y="-65" font-family="Arial, sans-serif" font-size="11" fill="white" text-anchor="middle" opacity="0.8">Laboremus</text>
+  </g>
+</svg>
