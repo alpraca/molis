@@ -250,7 +250,7 @@ export default function AdminPanel() {
                         <span className="text-sm text-gray-900">{student.klasa}</span>
                       </div>
                       <div className="flex justify-between">
-                        <span className="text-sm font-medium text-gray-500">Zyra Kujdestare:</span>
+                        <span className="text-sm font-medium text-gray-500">Mësuesja Kujdestare:</span>
                         <span className="text-sm text-gray-900">{student.zyrhaKujdestare}</span>
                       </div>
                       <div className="flex justify-between">
@@ -287,7 +287,7 @@ export default function AdminPanel() {
                     Klasa
                   </th>
                   <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">
-                    Zyra Kujdestare
+                    Mësuesja Kujdestare
                   </th>
                   <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">
                     Ora
@@ -384,7 +384,7 @@ export default function AdminPanel() {
                 </div>
                 <div>
                   <label className="block text-sm font-medium text-gray-700 mb-1">
-                    Zyra Kujdestare
+                    Mësuesja Kujdestare
                   </label>
                   <input
                     type="text"

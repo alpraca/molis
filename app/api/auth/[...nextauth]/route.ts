@@ -1,4 +1,4 @@
-import NextAuth, { NextAuthOptions } from 'next-auth'
+import NextAuth, { NextAuthOptions, User } from 'next-auth'
 import CredentialsProvider from 'next-auth/providers/credentials'
 import bcrypt from 'bcryptjs'
 import { prisma } from '@/lib/prisma'
@@ -42,12 +42,12 @@ export const authOptions: NextAuthOptions = {
           email: user.email,
           name: user.name,
           role: user.role
-        }
+        } as User & { role: string }
       }
     })
   ],
   callbacks: {
-    async jwt({ token, user }) {
+    async jwt({ token, user, trigger }) {
       if (user) {
         token.role = (user as any).role
         token.id = user.id
@@ -55,9 +55,9 @@ export const authOptions: NextAuthOptions = {
       return token
     },
     async session({ session, token }) {
-      if (session.user) {
-        (session.user as any).role = token.role
-        (session.user as any).id = token.id
+      if (session?.user && token) {
+        (session.user as any).role = token.role as string
+        (session.user as any).id = token.id as string
       }
       return session
     }
